@@ -1,0 +1,11 @@
+C:\Users\labsfiap\Downloads\GAMECARDS\CardGame.Domain\obj\Debug\net9.0\CardGame.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\labsfiap\Downloads\GAMECARDS\CardGame.Domain\obj\Debug\net9.0\CardGame.Domain.AssemblyInfoInputs.cache
+C:\Users\labsfiap\Downloads\GAMECARDS\CardGame.Domain\obj\Debug\net9.0\CardGame.Domain.AssemblyInfo.cs
+C:\Users\labsfiap\Downloads\GAMECARDS\CardGame.Domain\obj\Debug\net9.0\CardGame.Domain.csproj.CoreCompileInputs.cache
+C:\Users\labsfiap\Downloads\GAMECARDS\CardGame.Domain\bin\Debug\net9.0\CardGame.Domain.deps.json
+C:\Users\labsfiap\Downloads\GAMECARDS\CardGame.Domain\bin\Debug\net9.0\CardGame.Domain.dll
+C:\Users\labsfiap\Downloads\GAMECARDS\CardGame.Domain\bin\Debug\net9.0\CardGame.Domain.pdb
+C:\Users\labsfiap\Downloads\GAMECARDS\CardGame.Domain\obj\Debug\net9.0\CardGame.Domain.dll
+C:\Users\labsfiap\Downloads\GAMECARDS\CardGame.Domain\obj\Debug\net9.0\refint\CardGame.Domain.dll
+C:\Users\labsfiap\Downloads\GAMECARDS\CardGame.Domain\obj\Debug\net9.0\CardGame.Domain.pdb
+C:\Users\labsfiap\Downloads\GAMECARDS\CardGame.Domain\obj\Debug\net9.0\ref\CardGame.Domain.dll

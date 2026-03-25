@@ -1,0 +1,72 @@
+{
+  "MatchId": "9e0fa73c-4a33-4712-a7d3-395ed5f55758",
+  "Players": [
+    {
+      "Id": "17e8eaaa-b91b-405b-a12c-a25e0d592c3f",
+      "Name": "IA_Alpha",
+      "Hand": []
+    },
+    {
+      "Id": "6d347b1a-47e2-423d-87f2-f07abb6da08b",
+      "Name": "Human_User",
+      "Hand": []
+    }
+  ],
+  "History": [
+    {
+      "RoundNumber": 1,
+      "PlayerId": "17e8eaaa-b91b-405b-a12c-a25e0d592c3f",
+      "CardPlayed": {
+        "Suit": 2,
+        "Rank": 12
+      },
+      "Timestamp": "2026-03-25T12:31:03.4403101Z"
+    },
+    {
+      "RoundNumber": 2,
+      "PlayerId": "6d347b1a-47e2-423d-87f2-f07abb6da08b",
+      "CardPlayed": {
+        "Suit": 3,
+        "Rank": 13
+      },
+      "Timestamp": "2026-03-25T12:31:03.4403426Z"
+    },
+    {
+      "RoundNumber": 3,
+      "PlayerId": "17e8eaaa-b91b-405b-a12c-a25e0d592c3f",
+      "CardPlayed": {
+        "Suit": 0,
+        "Rank": 9
+      },
+      "Timestamp": "2026-03-25T12:31:03.4423562Z"
+    },
+    {
+      "RoundNumber": 4,
+      "PlayerId": "6d347b1a-47e2-423d-87f2-f07abb6da08b",
+      "CardPlayed": {
+        "Suit": 3,
+        "Rank": 12
+      },
+      "Timestamp": "2026-03-25T12:31:03.4423566Z"
+    },
+    {
+      "RoundNumber": 5,
+      "PlayerId": "17e8eaaa-b91b-405b-a12c-a25e0d592c3f",
+      "CardPlayed": {
+        "Suit": 0,
+        "Rank": 12
+      },
+      "Timestamp": "2026-03-25T12:31:03.4424221Z"
+    },
+    {
+      "RoundNumber": 6,
+      "PlayerId": "6d347b1a-47e2-423d-87f2-f07abb6da08b",
+      "CardPlayed": {
+        "Suit": 0,
+        "Rank": 13
+      },
+      "Timestamp": "2026-03-25T12:31:03.442423Z"
+    }
+  ],
+  "StartedAt": "2026-03-25T12:31:03.4354999Z"
+}
